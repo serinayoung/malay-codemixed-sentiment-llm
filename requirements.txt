@@ -1,0 +1,7 @@
+transformers>=4.46
+accelerate
+torch
+pandas
+numpy
+scikit-learn
+jupyter
