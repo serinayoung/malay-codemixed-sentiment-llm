@@ -1,0 +1,3 @@
+model,model_id,setting,n,accuracy,macro_f1,unparsed_rate,total_time_s,time_per_sample_s,peak_gpu_mem_gb,longest_prompt_tokens
+sailor,sail/Sailor2-1B-Chat,zero_shot,300,0.56,0.5560833113950711,0.0,17.50410254100001,0.05834700847000003,2.157594112,176
+sailor,sail/Sailor2-1B-Chat,few_shot,300,0.5766666666666667,0.5635654006174627,0.0033333333333333335,10.29393260200004,0.03431310867333347,2.36161024,380
