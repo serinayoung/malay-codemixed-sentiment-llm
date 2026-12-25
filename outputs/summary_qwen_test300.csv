@@ -1,0 +1,3 @@
+model,model_id,setting,n,accuracy,macro_f1,unparsed_rate,total_time_s,time_per_sample_s,peak_gpu_mem_gb,longest_prompt_tokens
+qwen,Qwen/Qwen2.5-1.5B-Instruct,zero_shot,300,0.55,0.5159103853373131,0.0,5.892122117999975,0.019640407059999917,3.367594496,176
+qwen,Qwen/Qwen2.5-1.5B-Instruct,few_shot,300,0.5533333333333333,0.5519796497621772,0.0,15.175719897000022,0.05058573299000007,3.67985408,380
